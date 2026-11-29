@@ -1,0 +1,11 @@
+/*! Tailwind CSS v2.2.19 | MIT License | tailwindcss.com */
+.inline-flex{display:inline-flex}
+.items-center{align-items:center}
+.justify-center{justify-content:center}
+.whitespace-nowrap{white-space:nowrap}
+.rounded-md{border-radius:.375rem}
+.px-4{padding-left:1rem;padding-right:1rem}
+.py-2{padding-top:.5rem;padding-bottom:.5rem}
+.text-sm{font-size:.875rem;line-height:1.25rem}
+.font-medium{font-weight:500}
+.transition-colors{transition-property:background-color,border-color,color,fill,stroke;transition-timing-function:cubic-bezier(0.4,0,0.2,1);transition-duration:150ms}

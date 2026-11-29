@@ -1,0 +1,14 @@
+{
+  "framework": null,
+  "buildCommand": "node scripts/build-offline.cjs",
+  "installCommand": "node --version",
+  "outputDirectory": "dist",
+  "headers": [
+    {
+      "source": "/sw.js",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+      ]
+    }
+  ]
+}
