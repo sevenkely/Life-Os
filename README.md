@@ -12,7 +12,7 @@ Les données personnelles sont dans Supabase avec un accès limité au compte co
 2. Ouvre les [secrets Edge Functions du projet Life OS](https://supabase.com/dashboard/project/ibhqobebswpspnwdeaix/functions/secrets).
 3. Ajoute la clé **Key** `GEMINI_API_KEY` et la **Value** qui est ta clé Gemini, puis enregistre.
 
-La clé doit rester dans Supabase. Elle n'appartient ni au code de la PWA ni aux variables publiques Vercel. La fonction `life-coach` utilise par défaut `gemini-2.5-flash`. Tu peux changer ce modèle en ajoutant un secret `GEMINI_MODEL` si ta clé a accès à un autre modèle. Le coach transmet uniquement la question que tu saisis lorsque tu appuies sur « Interroger le coach ».
+La clé doit rester dans Supabase. Elle n'appartient ni au code de la PWA ni aux variables publiques Vercel. La fonction `life-coach` utilise par défaut `gemini-3.5-flash-lite` ; l'ancien réglage `GEMINI_MODEL=gemini-2.5-flash` est automatiquement remplacé par ce modèle. Tu peux choisir un autre modèle accessible à ta clé avec le secret `GEMINI_MODEL`. Le coach transmet uniquement la question que tu saisis lorsque tu appuies sur « Interroger le coach ».
 
 Dans **Supabase → Authentication → URL Configuration**, renseigne `https://life-os-personnel.vercel.app` comme **Site URL** et ajoute cette adresse aux URL de redirection autorisées. Ce réglage permet aux courriels de confirmation de revenir à l'application.
 
